@@ -58,3 +58,8 @@ chrome.runtime.onMessage.addListener((msg, _sender, reply) => {
     chrome.runtime.openOptionsPage();
   }
 });
+
+// Toolbar icon: open the Naver English–Korean dictionary (KoDex takes over its search pages).
+chrome.action.onClicked.addListener(() => {
+  chrome.tabs.create({ url: 'https://en.dict.naver.com/' });
+});

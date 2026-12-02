@@ -3,6 +3,21 @@
   "name": "KoDex",
   "version": "0.3.0",
   "description": "Replaces the Naver English–Korean dictionary page with a two-panel view: definitions and etymology on the left, examples on the right.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "KoDex",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
   "permissions": [
     "storage",
     "declarativeNetRequest"

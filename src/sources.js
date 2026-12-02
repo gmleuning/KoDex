@@ -201,7 +201,13 @@
       if (rows.length < 2) continue;
       const charCells = [...rows[1].querySelectorAll('td')].map((td) => td.textContent.trim());
       if (charCells.length !== chars.length || charCells.join('') !== chars.join('')) continue;
-      const heads = [...rows[0].querySelectorAll('th')].map((th) => th.textContent.trim()).filter((s, i) => i > 0 || s);
+      // Gloss cells can hold a short and a full version (.vsShow / .vsHide): keep the full one.
+      const thText = (th) => {
+        const c = th.cloneNode(true);
+        c.querySelectorAll('.vsShow, .vsToggleElement').forEach((n) => n.remove());
+        return c.textContent.replace(/\s+/g, ' ').trim();
+      };
+      const heads = [...rows[0].querySelectorAll('th')].map(thText).filter((s, i) => i > 0 || s);
       const glossCells = heads.slice(-chars.length);
       chars.forEach((c, i) => { if (glossCells[i]) glosses[c] = glossCells[i]; });
       break;

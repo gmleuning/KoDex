@@ -105,6 +105,8 @@ Reload the tab. The frames appear in a strip at the bottom. To turn this off, ru
 | `src/sanitize.js` | Allow-list sanitizer for Wiktionary HTML |
 | `src/hide.css` | Hides Naver's own page before KoDex draws its layout |
 | `manifest.json`, `rules.json` | Extension manifest and header-rewriting rules |
+| `icons/` | Extension icons (16–128 px, from `kodex logo.ico`) |
+| `kodex.o/` | Separate Obsidian plugin (see its own README) |
 
 ## Updating
 
